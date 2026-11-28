@@ -1,5 +1,5 @@
 // ===================================================================
-// Game: octopi my heart
+// Game: octopi
 // ===================================================================
 
 const canvas = document.getElementById('gameCanvas');
@@ -1213,7 +1213,7 @@ function renderReveal() {
 
 shareButton.addEventListener('click', async function () {
   const shareData = {
-    title: 'octopi my heart',
+    title: 'octopi',
     text: 'a tiny puzzle for you',
     url: window.location.origin + window.location.pathname,
   };
@@ -1267,8 +1267,5 @@ function gameLoop() {
 }
 
 // -- Start -----------------------------------------------------------
-if (window.matchMedia('(pointer: coarse)').matches) {
-  document.getElementById('moveHint').textContent = 'use the arrow keys to move';
-}
 resetLevel();
 gameLoop();
